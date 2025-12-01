@@ -8,7 +8,7 @@ Good engineering is solving problems — not just writing code.
 I work with Flutter, Dart, Java, and modern web technologies.  
 From UI to performance, I enjoy shipping features that genuinely help people.
 
-Currently building BullXchange — a paper trading platform for upcoming traders in India.  
+Currently building BullXchange — a real-time paper trading platform for upcoming traders in India.  
 Tech + finance is where I love to experiment.
 
 I’m also strengthening my fundamentals in data structures, algorithms, and AI/ML to think and build better systems.
