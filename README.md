@@ -1,16 +1,26 @@
 ## Hi there 👋
 
-<!--
-**krishgupta1/krishgupta1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Krish, a software engineer based in India.
 
-Here are some ideas to get you started:
+I build products with clean design, reliable systems, and a focus on real-world use.  
+Good engineering is solving problems — not just writing code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work with Flutter, Dart, Java, and modern web technologies.  
+From UI to performance, I enjoy shipping features that genuinely help people.
+
+Currently building BullXchange — a paper trading platform for upcoming traders in India.  
+Tech + finance is where I love to experiment.
+
+I’m also strengthening my fundamentals in data structures, algorithms, and AI/ML to think and build better systems.
+
+If you want to understand how I approach software, my projects and commits will show you.
+
+---
+
+**A bit about me**
+
+• I like products that are fast, intuitive, and purposeful  
+• I care about scalable thinking, not shortcuts  
+• Always learning, always improving  
+• Interests: tech, finance, and building ideas that stick
+
